@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="David Adedeji — Data Analytics, Data Science, Streamlit Data Apps & Automation portfolio. Turning raw data into practical recommendations and real decisions." />
+  <title>David Adedeji — Data → Decisions</title>
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise"></div>
+  <div class="cursor-glow"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="David Adedeji home">
+      <div class="brand-mark"><span>DA</span></div>
+      <span>DAVID ADEDEJI<span class="brand-dot">.</span></span>
+    </a>
+
+    <nav class="nav" id="primaryNav" aria-label="Primary navigation">
+      <a href="#about">About me</a>
+      <a href="#focus">Focus</a>
+      <a href="#approach">Approach</a>
+      <a href="#work">Work</a>
+      <a href="#toolkit">Toolkit</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <span class="nav-indicator" aria-hidden="true"></span>
+    </nav>
+    <div class="header-actions">
+      <button
+        class="theme-toggle"
+        id="themeToggle"
+        type="button"
+        aria-label="Switch to light mode"
+        aria-pressed="false"
+        title="Switch theme"
+      >
+        <svg class="theme-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+          <defs>
+            <mask id="moonMask">
+              <rect width="24" height="24" fill="#fff" />
+              <circle class="moon-cutout" cx="16.5" cy="8" r="5.5" fill="#000" />
+            </mask>
+          </defs>
+          <circle class="sun-core" cx="12" cy="12" r="5.5" fill="currentColor" mask="url(#moonMask)" />
+          <g class="sun-rays" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+            <line x1="12" y1="2.2" x2="12" y2="4.4" />
+            <line x1="12" y1="19.6" x2="12" y2="21.8" />
+            <line x1="2.2" y1="12" x2="4.4" y2="12" />
+            <line x1="19.6" y1="12" x2="21.8" y2="12" />
+            <line x1="5.07" y1="5.07" x2="6.63" y2="6.63" />
+            <line x1="17.37" y1="17.37" x2="18.93" y2="18.93" />
+            <line x1="18.93" y1="5.07" x2="17.37" y2="6.63" />
+            <line x1="6.63" y1="17.37" x2="5.07" y2="18.93" />
+          </g>
+        </svg>
+      </button>
+
+      <a class="header-cta" href="#contact">Let's talk <span>↗</span></a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="primaryNav"
+      >
+        <span class="menu-lines" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="pulse"></span> DATA ANALYTICS · DATA SCIENCE · AUTOMATION &amp; DATA APPS</div>
+        <h1>I integrate <em>Data Science</em><br />into analytics &amp; live data apps.</h1>
+        <p class="hero-lede">
+          I apply Data Analytics, Machine Learning, workflow automation, and Streamlit app
+          development to clean raw datasets, uncover patterns, and build predictive tools—turning
+          complex data into practical recommendations and real decisions, not just stylish dashboards.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Explore my work <span>↓</span></a>
+          <a class="button button-ghost" href="#contact">Start a conversation <span>↗</span></a>
+        </div>
+        <div class="hero-stack">
+          <span>Python</span><i>·</i><span>SQL</span><i>·</i><span>Power BI</span><i>·</i><span>Streamlit</span><i>·</i><span>Excel</span><i>·</i><span>Automation</span><i>·</i><span>Machine Learning</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="profile-orbit orbit-a"></div>
+        <div class="profile-orbit orbit-b"></div>
+        <div class="profile-wrap">
+          <div class="profile-frame">
+            <img src="profile.png" alt="David Adedeji profile portrait" class="profile-photo" />
+          </div>
+          <div class="profile-tag">
+            <span class="profile-status"></span>
+            Open for 2027 internships &amp; collaborations
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Capabilities">
+      <div class="ticker-track">
+        <span>DATA CLEANING</span><b>✦</b><span>EXPLORATORY ANALYSIS</span><b>✦</b><span>MACHINE LEARNING</span><b>✦</b><span>BUSINESS INTELLIGENCE</span><b>✦</b><span>STREAMLIT APPS</span><b>✦</b><span>PREDICTIVE MODELING</span><b>✦</b><span>DECISION INSIGHTS</span><b>✦</b>
+        <span>DATA CLEANING</span><b>✦</b><span>EXPLORATORY ANALYSIS</span><b>✦</b><span>MACHINE LEARNING</span><b>✦</b><span>BUSINESS INTELLIGENCE</span><b>✦</b><span>STREAMLIT APPS</span><b>✦</b><span>PREDICTIVE MODELING</span><b>✦</b><span>DECISION INSIGHTS</span><b>✦</b>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="section-heading reveal">
+        <span class="section-index">01 / ABOUT ME</span>
+        <h2>I started with Mathematics &amp; CS.<br /><em>Data Science brought it together.</em></h2>
+      </div>
+
+      <div class="about-grid">
+        <aside class="about-card glass-card reveal" aria-label="Academic and career profile">
+          <div class="about-card-top">
+            <span class="visual-label">PROFILE // CU-NG</span>
+            <span class="about-badge"><i class="pulse"></i>MARCH 2027</span>
+          </div>
+
+          <div class="about-formula">
+            <span>MATH</span><i>+</i><span>COMPUTING</span><i>→</i><em>DECISIONS</em>
+          </div>
+
+          <dl class="about-facts">
+            <div>
+              <dt>DEGREE</dt>
+              <dd>B.Sc. Industrial Mathematics with Computer Science</dd>
+            </div>
+            <div>
+              <dt>INSTITUTION</dt>
+              <dd>Covenant University, Nigeria</dd>
+            </div>
+            <div>
+              <dt>FOCUS</dt>
+              <dd>Data Analytics · Machine Learning · Streamlit Apps · Automation</dd>
+            </div>
+            <div>
+              <dt>AVAILABILITY</dt>
+              <dd>Open for 2027 Internships (from March) &amp; Team Projects</dd>
+            </div>
+          </dl>
+        </aside>
+
+        <div class="about-story reveal">
+          <p>
+            I am currently pursuing a <strong>B.Sc. in Industrial Mathematics with Computer Science</strong>
+            at <strong>Covenant University, Nigeria</strong>—a blend of quantitative modeling, statistics,
+            algorithms, and software thinking that shapes how I break down messy, real-world problems.
+          </p>
+          <p>
+            Rather than stopping at static charts or isolated notebooks, I enjoy connecting the full loop:
+            cleaning and querying raw data, uncovering patterns through analysis and machine learning, and
+            packaging the results into <strong>interactive Streamlit apps</strong> that people can actually
+            explore and act on.
+          </p>
+          <p>
+            Through self-directed builds across SQL, Python, Power BI, and Streamlit, I am sharpening my
+            skills for practical business impact—and actively preparing for <strong>2027 internships
+            (starting March)</strong> where I can learn fast, contribute meaningfully, and grow alongside a
+            strong data team.
+          </p>
+
+          <div class="about-highlights">
+            <div>
+              <small>DISCIPLINE</small>
+              <strong>Mathematics &amp; CS</strong>
+            </div>
+            <div>
+              <small>APPROACH</small>
+              <strong>End-to-End Data</strong>
+            </div>
+            <div>
+              <small>TARGET</small>
+              <strong>March 2027 Intern</strong>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a class="button button-primary button-icon" href="resume.pdf" download="David_Adedeji_Resume.pdf">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <polyline points="7 10 12 15 17 10" />
+                <line x1="12" y1="15" x2="12" y2="3" />
+              </svg>
+              <span>Download Resume</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="focus" class="section focus">
+      <div class="section-heading split-heading reveal">
+        <div>
+          <span class="section-index">02 / CORE FOCUS</span>
+          <h2>How analytics, science &amp;<br /><em>automation show up.</em></h2>
+        </div>
+        <p>
+          These are the four disciplines I am actively studying, building projects in, and connecting—turning raw datasets into reliable pipelines, predictive insights, and live apps.
+        </p>
+      </div>
+
+      <div class="focus-grid">
+        <article class="focus-card glass-card reveal">
+          <div class="focus-top">
+            <span class="focus-num">01</span>
+            <span class="focus-tag">ANALYTICS &amp; BI</span>
+          </div>
+          <h3>Data Analytics &amp; Business Intelligence</h3>
+          <p>
+            Cleaning, querying, and exploring complex datasets to uncover trends, track performance, and surface practical recommendations rather than surface-level visuals.
+          </p>
+          <small>SQL · Power BI · Excel · DAX · EDA</small>
+        </article>
+
+        <article class="focus-card glass-card reveal">
+          <div class="focus-top">
+            <span class="focus-num">02</span>
+            <span class="focus-tag">DATA SCIENCE</span>
+          </div>
+          <h3>Machine Learning &amp; Predictive Modeling</h3>
+          <p>
+            Applying statistics, feature engineering, and supervised/unsupervised models—from forecasting to NLP sentiment analysis—to anticipate outcomes and explain patterns.
+          </p>
+          <small>Python · Scikit-learn · Pandas · Statistics · NLP</small>
+        </article>
+
+        <article class="focus-card glass-card reveal">
+          <div class="focus-top">
+            <span class="focus-num">03</span>
+            <span class="focus-tag">DATA APPS</span>
+          </div>
+          <h3>Interactive Streamlit Applications</h3>
+          <p>
+            Packaging analyses and machine learning models into clean, browser-ready web apps so users can upload data, test scenarios, and explore insights without touching code.
+          </p>
+          <small>Streamlit · Python · Interactive Dashboards</small>
+        </article>
+
+        <article class="focus-card glass-card reveal">
+          <div class="focus-top">
+            <span class="focus-num">04</span>
+            <span class="focus-tag">AUTOMATION</span>
+          </div>
+          <h3>Data &amp; Workflow Automation</h3>
+          <p>
+            Building reproducible Python and SQL scripts that automate repetitive data cleaning, validation, and reporting—eliminating manual bottlenecks and reducing human error.
+          </p>
+          <small>Python Pipelines · SQL Scripts · Power Query · ETL</small>
+        </article>
+      </div>
+
+      <p class="focus-footnote reveal">
+        Each discipline feeds into my end-to-end process below—see my <a href="#approach">workflow approach ↓</a> or <a href="#work">selected projects ↗</a>.
+      </p>
+    </section>
+
+    <section id="approach" class="section approach">
+      <div class="section-heading split-heading reveal">
+        <div>
+          <span class="section-index">03 / APPROACH</span>
+          <h2>From messy rows<br />to <em>meaning.</em></h2>
+        </div>
+        <p>
+          A repeatable four-step workflow—connecting automated data prep, modeling, and interactive delivery to practical decisions.
+        </p>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-card reveal">
+          <span>01</span><h3>Clean &amp; Automate</h3>
+          <p>Transform inconsistent, incomplete datasets into reliable inputs—using repeatable scripts to automate cleaning and validation.</p>
+          <small>SQL · Pandas · Power Query · Automation</small>
+        </article>
+        <article class="process-card reveal">
+          <span>02</span><h3>Analyze &amp; Model</h3>
+          <p>Ask sharper questions, uncover statistical patterns, and build predictive or NLP models where forecasting adds real value.</p>
+          <small>Python · SQL · Statistics · Scikit-learn</small>
+        </article>
+        <article class="process-card reveal">
+          <span>03</span><h3>Visualize &amp; Build</h3>
+          <p>Design focused Power BI dashboards and interactive Streamlit apps so users can explore metrics and test scenarios live.</p>
+          <small>Power BI · DAX · Streamlit</small>
+        </article>
+        <article class="process-card reveal">
+          <span>04</span><h3>Recommend &amp; Deliver</h3>
+          <p>Translate analysis and model outputs into clear, practical recommendations that support confident business decisions.</p>
+          <small>Insights · Reporting · Storytelling</small>
+        </article>
+      </div>
+    </section>
+
+    <section id="work" class="section work">
+      <div class="section-heading split-heading reveal">
+        <div>
+          <span class="section-index">04 / SELECTED WORK</span>
+          <h2>Proof in the<br /><em>work.</em></h2>
+        </div>
+        <p>Selected projects across Analytics &amp; BI, Data Science, Streamlit Data Apps, and Automation—each structured from business problem to decision.</p>
+      </div>
+
+      <div class="work-filters reveal" role="tablist" aria-label="Filter projects by category">
+        <button class="filter-pill active" type="button" data-filter="all">All</button>
+        <button class="filter-pill" type="button" data-filter="analytics">Analytics &amp; BI</button>
+        <button class="filter-pill" type="button" data-filter="science">Data Science &amp; ML</button>
+        <button class="filter-pill" type="button" data-filter="apps">Data Apps</button>
+        <button class="filter-pill" type="button" data-filter="automation">Automation</button>
+      </div>
+
+      <div class="projects" id="projectsGrid">
+        <!-- 01: Analytics & BI + Data Science (NLP) -->
+        <article class="project-card reveal" data-categories="analytics science">
+          <div class="project-visual delites-visual">
+            <div class="visual-label">CASE STUDY / 01</div>
+            <div class="pipeline">
+              <span>SQL</span><i>→</i><span>POWER QUERY</span><i>→</i><span>PYTHON NLP</span><i>→</i><span>POWER BI</span>
+            </div>
+            <div class="mock-dashboard">
+              <div class="dash-kpi"><small>SALES</small><strong>$1.28M</strong><span>↗ 12.6%</span></div>
+              <div class="dash-chart"><span style="height:38%"></span><span style="height:55%"></span><span style="height:48%"></span><span style="height:74%"></span><span style="height:62%"></span><span style="height:91%"></span><span style="height:78%"></span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>01 · ANALYTICS &amp; NLP</span><span>SQL · PYTHON · POWER BI · PPTX</span></div>
+            <h3>Erlingo Store Analysis</h3>
+            <p>End-to-end analysis from SQL extraction and Power Query cleaning to Python NLTK sentiment analysis, Power BI reporting, and stakeholder presentation slides.</p>
+            <div class="project-links">
+              <a href="projects/erlingo-store.html" class="text-link">View case study <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 02: Analytics & BI only -->
+        <article class="project-card reveal" data-categories="analytics">
+          <div class="project-visual survey-visual">
+            <div class="visual-label">CASE STUDY / 02</div>
+            <div class="donut">
+              <div class="donut-hole"><strong>DATA</strong><small>PROFESSIONALS</small></div>
+            </div>
+            <div class="legend"><span><i></i>Data Analyst</span><span><i></i>Data Scientist</span><span><i></i>Other</span></div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>02 · ANALYTICS &amp; BI</span><span>POWER BI · POWER QUERY</span></div>
+            <h3>Data Professional Survey</h3>
+            <p>Explored global career roles, salary benchmarks, programming preferences, and job satisfaction patterns through an interactive Power BI dashboard.</p>
+            <div class="project-links">
+              <a href="projects/data-survey.html" class="text-link">View case study <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03: Analytics & BI only -->
+        <article class="project-card reveal" data-categories="analytics">
+          <div class="project-visual superstore-visual">
+            <div class="visual-label">CASE STUDY / 03</div>
+            <div class="region-bars">
+              <div><label>WEST</label><span style="width:92%"></span><b>$500K</b></div>
+              <div><label>EAST</label><span style="width:79%"></span><b>$430K</b></div>
+              <div><label>CENTRAL</label><span style="width:69%"></span><b>$380K</b></div>
+              <div><label>SOUTH</label><span style="width:48%"></span><b>$250K</b></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>03 · ANALYTICS &amp; BI</span><span>EXCEL · POWER QUERY · DAX</span></div>
+            <h3>Superstore Sales Analysis</h3>
+            <p>Analyzed regional sales, shipping modes, customer segments, and payment behavior to uncover actionable revenue and retention opportunities.</p>
+            <div class="project-links">
+              <a href="projects/superstore-sales.html" class="text-link">View case study <span>↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04: Data Science & ML only -->
+        <article class="project-card project-planned reveal" data-categories="science">
+          <div class="project-visual planned-visual">
+            <div class="visual-label">PLANNED BUILD / 04</div>
+            <div class="planned-ui">
+              <div class="planned-row"><span>CHURN MODELING</span><b>VALIDATION &amp; SHAP</b></div>
+              <div class="planned-meter"><span style="width:78%"></span></div>
+              <div class="planned-row"><span>PRECISION / RECALL</span><b>DECISION MEMO</b></div>
+              <div class="planned-meter"><span style="width:62%"></span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>04 · DATA SCIENCE &amp; ML</span><span>PYTHON · SCIKIT-LEARN · SHAP</span></div>
+            <h3>Customer Churn Prediction &amp; Error Analysis</h3>
+            <p>Planned classification study comparing baseline vs. tuned models with strict leakage checks, calibration, threshold trade-offs, and a business retention memo.</p>
+            <div class="project-links">
+              <span class="text-link muted-link">Planned build · 2026</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 05: Data Science & ML only -->
+        <article class="project-card project-planned reveal" data-categories="science">
+          <div class="project-visual planned-visual">
+            <div class="visual-label">PLANNED BUILD / 05</div>
+            <div class="planned-ui">
+              <div class="planned-row"><span>DEMAND FORECAST</span><b>TIME-SERIES CV</b></div>
+              <div class="forecast-bars">
+                <span style="height:40%"></span><span style="height:56%"></span><span style="height:48%"></span><span style="height:70%"></span><span class="is-forecast" style="height:78%"></span><span class="is-forecast" style="height:88%"></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>05 · DATA SCIENCE &amp; ML</span><span>PYTHON · STATSMODELS · PANDAS</span></div>
+            <h3>Retail Demand Forecasting &amp; Inventory Brief</h3>
+            <p>Planned time-series forecasting project evaluating seasonality, rolling-window backtesting, error slices, and stockout/overstock cost trade-offs.</p>
+            <div class="project-links">
+              <span class="text-link muted-link">Planned build · 2026</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 06: Data Apps only -->
+        <article class="project-card project-planned reveal" data-categories="apps">
+          <div class="project-visual planned-visual">
+            <div class="visual-label">PLANNED BUILD / 06</div>
+            <div class="planned-ui">
+              <div class="planned-row"><span>STREAMLIT WORKSPACE</span><b>LIVE FILTERS</b></div>
+              <div class="planned-pills"><span>COHORTS</span><span>KPI TRENDS</span><span>CSV EXPORT</span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>06 · DATA APP</span><span>STREAMLIT · PYTHON · PLOTLY · SQL</span></div>
+            <h3>Interactive KPI &amp; Cohort Explorer App</h3>
+            <p>Planned multi-view Streamlit web app allowing stakeholders to slice customer segments, inspect retention cohorts, and export custom summary views live.</p>
+            <div class="project-links">
+              <span class="text-link muted-link">Planned build · 2026</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 07: Data Apps only -->
+        <article class="project-card project-planned reveal" data-categories="apps">
+          <div class="project-visual planned-visual">
+            <div class="visual-label">PLANNED BUILD / 07</div>
+            <div class="planned-ui">
+              <div class="planned-row"><span>STREAMLIT NLP TOOL</span><b>INTERACTIVE UI</b></div>
+              <div class="planned-pills"><span>POSITIVE</span><span>NEUTRAL</span><span>ISSUES</span></div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>07 · DATA APP</span><span>STREAMLIT · PYTHON · NLTK</span></div>
+            <h3>Live Customer Review &amp; Sentiment App</h3>
+            <p>Planned browser-ready Streamlit app where users upload review CSVs or test text to classify sentiment, inspect complaint themes, and surface quick takeaways.</p>
+            <div class="project-links">
+              <span class="text-link muted-link">Planned build · 2026</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- 08: Automation + Data Apps -->
+        <article class="project-card project-planned reveal" data-categories="automation apps">
+          <div class="project-visual planned-visual">
+            <div class="visual-label">PLANNED BUILD / 08</div>
+            <div class="planned-ui">
+              <div class="planned-flow">
+                <span>RAW CSV</span><i>→</i><span>VALIDATE</span><i>→</i><span>CLEAN</span><i>→</i><span>REPORT</span>
+              </div>
+            </div>
+          </div>
+          <div class="project-body">
+            <div class="project-meta"><span>08 · AUTOMATION &amp; APP</span><span>PYTHON · PANDAS · STREAMLIT</span></div>
+            <h3>Automated Data Cleaner &amp; KPI Reporter</h3>
+            <p>Planned Python automation pipeline wrapped in a Streamlit UI that ingests messy spreadsheets, fixes quality issues, and generates clean summary reports in one click.</p>
+            <div class="project-links">
+              <span class="text-link muted-link">Planned build · 2026</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="work-more-wrap reveal" id="workMoreWrap">
+        <button class="button button-ghost work-more-btn" id="workMoreBtn" type="button" aria-expanded="false">
+          <span id="workMoreText">See more projects</span>
+          <svg class="caret-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 12 15 18 9" />
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <section id="toolkit" class="section toolkit">
+      <div class="section-heading split-heading reveal">
+        <div>
+          <span class="section-index">05 / TOOLKIT</span>
+          <h2>The tools behind<br />the <em>insight.</em></h2>
+        </div>
+        <p>No arbitrary skill percentages. Just the core technologies I work and build with to clean, analyze, model, and automate data.</p>
+      </div>
+
+      <div class="tool-grid reveal">
+        <div class="tool-group"><span>01</span><h3>Analysis &amp; Prep</h3><div>Python · Pandas · NumPy · Excel</div></div>
+        <div class="tool-group"><span>02</span><h3>Database &amp; ETL</h3><div>SQL · SQL Server · Power Query</div></div>
+        <div class="tool-group"><span>03</span><h3>BI &amp; Data Apps</h3><div>Power BI · DAX · Streamlit</div></div>
+        <div class="tool-group"><span>04</span><h3>Science &amp; Automation</h3><div>Statistics · Machine Learning · NLTK · Python Scripts</div></div>
+      </div>
+    </section>
+
+
+    <section class="section philosophy">
+      <div class="quote-card reveal">
+        <span class="section-index">06 / HOW I THINK</span>
+        <blockquote>“Tools and visuals aren't the destination.<br /><em>A better decision is.</em>”</blockquote>
+        <div class="principles">
+          <div><b>01</b><span>Start with the business goal</span></div>
+          <div><b>02</b><span>Separate signal from noise</span></div>
+          <div><b>03</b><span>Build insight teams can use</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="section-heading reveal">
+        <span class="section-index">07 / WHAT I CAN HELP WITH</span>
+        <h2>Ready to support<br /><em>your data team.</em></h2>
+      </div>
+      <div class="service-grid">
+        <article class="service reveal"><span>01</span><h3>2027 Internship Placement</h3><p>Available from March 2027 for Data Analyst or Data Science internships—ready to learn fast, own real tasks, and grow with your team.</p></article>
+        <article class="service reveal"><span>02</span><h3>Analytics &amp; Automation</h3><p>Take repetitive data cleaning, SQL querying, Power BI reporting, and Python workflow automation off your team's daily backlog.</p></article>
+        <article class="service reveal"><span>03</span><h3>Modeling &amp; Data Apps</h3><p>Support exploratory analysis, predictive modeling experiments, and lightweight Streamlit prototypes that bring insights to life.</p></article>
+        <article class="service reveal"><span>04</span><h3>Clear Docs &amp; Reporting</h3><p>Document queries, assumptions, and findings clearly—translating technical work into concise summaries stakeholders can use.</p></article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-panel reveal">
+        <span class="section-index">08 / CONTACT</span>
+        <h2>Have data that<br /><em>needs answers?</em></h2>
+        <p>Open to 2027 internships (starting March), team collaborations, and projects across Data Analytics, Data Science, Automation, and Streamlit Apps.</p>
+        <a class="contact-link" href="mailto:your.email@example.com">your.email@example.com <span>↗</span></a>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn">LinkedIn ↗</a>
+          <a href="#" aria-label="GitHub">GitHub ↗</a>
+          <a href="resume.pdf" download="David_Adedeji_Resume.pdf" aria-label="Download Resume">Resume ↓</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>DAVID ADEDEJI</span>
+    <span>DATA → DECISIONS</span>
+    <span>© 2026 · <a href="#top" class="footer-top">BACK TO TOP ↑</a></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
